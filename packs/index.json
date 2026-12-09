@@ -1,0 +1,61 @@
+{
+  "app": "hakomado",
+  "type": "pack-index",
+  "packs": [
+    {
+      "id": "hololive",
+      "file": "hololive.json",
+      "name": "ホロライブ",
+      "nameEn": "hololive",
+      "author": "Hakomado",
+      "updated": "2026-12-08",
+      "channels": 76,
+      "description": "初期データのホロライブと同じ内容です。削除したあとに追加し直すときや、パックの見本として",
+      "descriptionEn": "The same channels as the default hololive data. Use it to add them back after deleting them, or as a sample pack"
+    },
+    {
+      "id": "holostars",
+      "file": "holostars.json",
+      "name": "ホロスターズ",
+      "nameEn": "HOLOSTARS",
+      "author": "Hakomado",
+      "updated": "2026-12-08",
+      "channels": 18,
+      "description": "ホロスターズ・HOLOSTARS English のタレントと公式チャンネル (公式サイトのタレント一覧から作成。卒業した方は含みません)。期・区分のラベルが付きます",
+      "descriptionEn": "Channels of HOLOSTARS and HOLOSTARS English talents and the official channels (made from the talent list on the official website; graduated talents not included). Labeled by generation"
+    },
+    {
+      "id": "nijisanji",
+      "file": "nijisanji.json",
+      "name": "にじさんじ",
+      "nameEn": "NIJISANJI",
+      "author": "Hakomado",
+      "updated": "2026-12-08",
+      "channels": 202,
+      "description": "にじさんじ・NIJISANJI EN のライバーのメインチャンネルと公式チャンネル (公式サイトのライバー一覧から作成。卒業した方は含みません)。期・デビューの年のラベルが付きます。アドオン「にじさんじ」と組み合わせると配信状況の確認が軽くなります",
+      "descriptionEn": "Main channels of NIJISANJI and NIJISANJI EN livers and the official channels (made from the talent list on the official website; graduated livers not included). Labeled by debut group or year. Pairs with the NIJISANJI add-on to make stream checks lighter"
+    },
+    {
+      "id": "vspo",
+      "file": "vspo.json",
+      "name": "ぶいすぽっ!",
+      "nameEn": "VSPO!",
+      "author": "Hakomado",
+      "updated": "2026-11-24",
+      "channels": 33,
+      "description": "ぶいすぽっ!・VSPO! EN のメンバーのチャンネル (公式サイトのメンバー紹介から作成)。アドオン「ぶいすぽっ!」と組み合わせると配信状況の確認が軽くなります",
+      "descriptionEn": "Channels of VSPO! and VSPO! EN members (made from the member list on the official website). Pairs with the VSPO! add-on to make stream checks lighter"
+    },
+    {
+      "id": "stpr",
+      "file": "stpr.json",
+      "name": "STPR (すとぷり)",
+      "nameEn": "STPR",
+      "author": "Hakomado",
+      "updated": "2026-11-24",
+      "channels": 41,
+      "description": "STPR 所属のクリエイターとグループのチャンネル (すとぷり・騎士X・AMPTAKxCOLORS・めておら・すにすて・とぅるりぷ など。公式サイトから作成)。アドオン「STPR (すとぷり)」と組み合わせると配信状況の確認が軽くなります",
+      "descriptionEn": "Channels of STPR creators and groups (Strawberry Prince, Knight X, AMPTAKxCOLORS, Meteorites, SneakerStep, True&Lip and more; made from the official website). Pairs with the STPR add-on to make stream checks lighter"
+    }
+  ]
+}

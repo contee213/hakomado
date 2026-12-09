@@ -1,0 +1,135 @@
+{
+  "app": "hakomado",
+  "type": "channels",
+  "name": "ホロスターズ",
+  "author": "Hakomado",
+  "updated": "2026-12-08",
+  "channels": [
+    {
+      "channelId": "UCZgOv3YDEs-ZnZWDYVwJdmA",
+      "name": "奏手イヅル",
+      "handle": "@KanadeIzuru",
+      "group": "1期生",
+      "icon": "https://yt3.googleusercontent.com/Qs61AtpO3KUdrX8ojVBFPZmLIXK3s5DiLrZ9ub6h2-ym_TckG1oox2Il1L4qOFzjy4wACxncFUQ=s88-c-k-c0x00ffffff-no-rj"
+    },
+    {
+      "channelId": "UCNVEsYbiZjH5QLmGeSgTSzg",
+      "name": "アステル・レダ",
+      "handle": "@AstelLeda",
+      "group": "2期生",
+      "icon": "https://yt3.googleusercontent.com/dY6WTtYvc9ocqLWnyTXaGBiZSa_uIYEU7FEqGF8u3Ivbu3d3YBj2NJfls6dn_EvkvIAlr2ztfA=s88-c-k-c0x00ffffff-no-rj"
+    },
+    {
+      "channelId": "UCANDOlYTJT7N5jlRC3zfzVA",
+      "name": "夕刻ロベル",
+      "handle": "@YukokuRoberu",
+      "group": "2期生",
+      "icon": "https://yt3.googleusercontent.com/087yj2idU-aFOILEg1aycYQopvTOEQw4oILbI4p0u5jjSwauZRzfQkNvIhcKeUdLK-4owPQa4w=s88-c-k-c0x00ffffff-no-rj"
+    },
+    {
+      "channelId": "UCwL7dgTxKo8Y4RFIKWaf8gA",
+      "name": "荒咬オウガ",
+      "handle": "@AragamiOga",
+      "group": "3期生",
+      "icon": "https://yt3.googleusercontent.com/ytc/AIdro_no8uiFd1WlhKoZYuEgmQqu4HfEdgKbvh5NF21Tw24b4A=s88-c-k-c0x00ffffff-no-rj"
+    },
+    {
+      "channelId": "UCc88OV45ICgHbn3ZqLLb52w",
+      "name": "夜十神封魔",
+      "handle": "@YatogamiFuma",
+      "group": "UPROAR!!",
+      "icon": "https://yt3.googleusercontent.com/wHtqHQ5LdCv_PnI-EeHUoedJgOe-fQcv9Fhkb7cod7oTo-f3rKJBJA0xSsVS4BhO9HnShdrnBA=s88-c-k-c0x00ffffff-no-rj"
+    },
+    {
+      "channelId": "UCgRqGV1gBf2Esxh0Tz1vxzw",
+      "name": "羽継烏有",
+      "handle": "@UtsugiUyu",
+      "group": "UPROAR!!",
+      "icon": "https://yt3.googleusercontent.com/F8QDMCx8IrRiERV_Aat8HYnDDq8TmIEnquF6Sp8H6T-EuSF29q9Rf0YN57g1Yb6VJETuqkdM=s88-c-k-c0x00ffffff-no-rj"
+    },
+    {
+      "channelId": "UCyxtGMdWlURZ30WSnEjDOQw",
+      "name": "リージス・アルテア",
+      "handle": "@RegisAltare",
+      "group": "TEMPUS",
+      "icon": "https://yt3.googleusercontent.com/12Y9I0cP0EqJe4Wpkm19p_MythjFqYcMZRC3vN4bYPSzE9ANTIFXOhZdfP1TQpAi4Thw741twyg=s88-c-k-c0x00ffffff-no-rj"
+    },
+    {
+      "channelId": "UC2hx0xVkMoHGWijwr_lA01w",
+      "name": "アクセル・シリオス",
+      "handle": "@AxelSyrios",
+      "group": "TEMPUS",
+      "icon": "https://yt3.googleusercontent.com/uAvVek-I4lHF06RJdq5uPL-KHP3BvwtFgfBi7c9Yma8xUdAx_s8p0jc5GNooXJMSGizeoHXLiAk=s88-c-k-c0x00ffffff-no-rj"
+    },
+    {
+      "channelId": "UC7gxU6NXjKF1LrgOddPzgTw",
+      "name": "万象院ハッカ",
+      "handle": "@BanzoinHakka",
+      "group": "TEMPUS",
+      "icon": "https://yt3.googleusercontent.com/nC2GAWdVE3d-zpIcTLf0Tj4kve2VQ-12GqKB237p9aqT69TGKcRldFTnKT4MR8B4OjZFIYU_=s88-c-k-c0x00ffffff-no-rj"
+    },
+    {
+      "channelId": "UCMqGG8BRAiI1lJfKOpETM_w",
+      "name": "定水寺シンリ",
+      "handle": "@JosuijiShinri",
+      "group": "TEMPUS",
+      "icon": "https://yt3.googleusercontent.com/GkDmDWOfKfFkcVmG3-ECCRMeFR4bXlWBvuGO3xu3Ud68kVTWssXpn5q266BmtXvcHuzc5Ib2iFQ=s88-c-k-c0x00ffffff-no-rj"
+    },
+    {
+      "channelId": "UCHP4f7G2dWD4qib7BMatGAw",
+      "name": "ガビス・ベッテル",
+      "handle": "@GavisBettel",
+      "group": "TEMPUS",
+      "icon": "https://yt3.googleusercontent.com/kv71-xuB9kzbU7Bi4qsmkRXHc3wAgEU4rhllRnmGH4H23T825BKdGqEAcagTSE9r8BdsnG4lqQ=s88-c-k-c0x00ffffff-no-rj"
+    },
+    {
+      "channelId": "UC060r4zABV18vcahAWR1n7w",
+      "name": "マキナ・X・フレオン",
+      "handle": "@MachinaXFlayon",
+      "group": "TEMPUS",
+      "icon": "https://yt3.googleusercontent.com/Iqey4d65X8ZWvYVCSY_xkdzdDMcw1wSESqTenq3Lk6a0nUhwPe7csjYFT5rbAhIxnUFkpQl2=s88-c-k-c0x00ffffff-no-rj"
+    },
+    {
+      "channelId": "UCTVSOgYuSWmNAt-lnJPkEEw",
+      "name": "ジュラルド・ティー・レクスフォード",
+      "handle": "@JurardTRexford",
+      "group": "ARMIS",
+      "icon": "https://yt3.googleusercontent.com/SlCos_lnLDMWGDChJ7do9xTh4LsfXM6oKPGJqOmueHk8JMaHxxc2Y6-axY9ddMik95ATJgp5EQ=s88-c-k-c0x00ffffff-no-rj"
+    },
+    {
+      "channelId": "UCJv02SHZgav7Mv3V0kBOR8Q",
+      "name": "ゴールドブレット",
+      "handle": "@Goldbulletch",
+      "group": "ARMIS",
+      "icon": "https://yt3.googleusercontent.com/pP_ShozRg9Hn8dyB4D8ODtdI9ShTY3AMOKui418InNDz9jwGYIRRH6bxdl7KX55SjmFMZlMUvg=s88-c-k-c0x00ffffff-no-rj"
+    },
+    {
+      "channelId": "UCLk1hcmxg8rJ3Nm1_GvxTRA",
+      "name": "オクタビオ",
+      "handle": "@Octavio_en",
+      "group": "ARMIS",
+      "icon": "https://yt3.googleusercontent.com/ClHHOz-dZWdpgj2NuXdKjE8jdHnpkaKWENIUJboPQtIYClq47xlwD4Eh_GYH-dLSFz5QKEhe0zg=s88-c-k-c0x00ffffff-no-rj"
+    },
+    {
+      "channelId": "UCajbFh6e_R8QZdHAMbbi4rQ",
+      "name": "クリムゾン・ルーズ",
+      "handle": "@CrimzonRuze",
+      "group": "ARMIS",
+      "icon": "https://yt3.googleusercontent.com/oOudWIrMa-vuBgBZmxfD-ckb9F8indUDW_aoRF5Ikm2wOFitakpZITg4a7QsO5vwam_bH2xd=s88-c-k-c0x00ffffff-no-rj"
+    },
+    {
+      "channelId": "UCWsfcksUUpoEvhia0_ut0bA",
+      "name": "ホロスターズ公式",
+      "handle": "@HOLOSTARS",
+      "group": "公式",
+      "icon": "https://yt3.googleusercontent.com/_XDJ6UWosywfyInhYgP5qk3NUBaVfGEWXIYLun-UfRPELVa8fnmWG50_awBQchn1c3G7ywDk=s88-c-k-c0x00ffffff-no-rj"
+    },
+    {
+      "channelId": "UCJxZpzx4wHzEYD-eCiZPikg",
+      "name": "HOLOSTARS English",
+      "handle": "@HOLOSTARSenglish",
+      "group": "公式",
+      "icon": "https://yt3.googleusercontent.com/z6zwrMvc-x5HBXMyx1UUFt_AbHiBC2SNiauTcN2e16YLqiTMuanb-XVxZktMD-twlahddrBWhw=s88-c-k-c0x00ffffff-no-rj"
+    }
+  ]
+}
