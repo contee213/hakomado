@@ -2,7 +2,7 @@
 
 [日本語](#日本語) | [English](#english)
 
-最終更新 / Last updated: 2026-12-06
+最終更新 / Last updated: 2026-12-16
 
 ---
 
@@ -19,6 +19,8 @@ Hakomado (以下「この拡張機能」) は、YouTube・Twitch の配信・動
 
 「訳す先」を選んだ枠の字幕は、Chrome の端末の中の翻訳で訳して、元の文字の下に出します。訳した文字も保存せず、どこにも送りません。訳すためのデータは Chrome 自身が落とし、Chrome の中に置きます。
 
+設定の実験的機能「いまの話題を出す」を ON にすると (はじめは OFF)、字幕を出した枠の字幕の文字と配信のタイトルを、Chrome の中の AI に渡して 1 行にまとめ、その枠に重ねて出します。AI は PC の中で動き、渡した文字もできた話題も保存せず、どこにも送りません。AI のデータは Chrome 自身が落とし、Chrome の中に置きます。
+
 ### ブラウザの中に保存する情報
 
 次の情報は、利用者のブラウザの中 (拡張機能の保存領域) にだけ保存します。開発者や第三者には送りません。
@@ -28,7 +30,7 @@ Hakomado (以下「この拡張機能」) は、YouTube・Twitch の配信・動
 - 視聴履歴・あとで見る・再生リスト (見た位置・同期のずれを含む)
 - 同時視聴で決めた、動画ごとの本編の位置
 - ⚾ ドラフトの指名の答えと、同時に配信中の登録チャンネルのどちらを長く聞いたかの 1 日ごとの記録 (ドラフトの上位・中位・下位を出すためだけに使います。分数は日が変わったら捨て、どちらが上かだけを残します。上限を超えたら古いものから消えます)
-- 配信状況を調べるために YouTube・Twitch から読んだもの (チャンネルごとの新しい配信・動画の ID と題名・日時、配信の状態と実際の開始・終了。取り直せる一時的な保存で、古いものは自動で消えます)
+- 配信状況を調べるために YouTube・Twitch から読んだもの (チャンネルごとの新しい配信・動画の ID と題名・日時、配信の状態と実際の開始・終了、枠に入れた Twitch の VOD・クリップの題名・チャンネル名など。取り直せる一時的な保存で、古いものは自動で消えます)
 - ライブラリの 🤝 (コラボの判定) の判定の記録 (当たっているかを確かめるため。8 日で消えます)
 - 動画ごとの音の大きさ (🎚 音量ミキサーの「聞こえる大きさをそろえる」と、コラボ再生の帯の「〰 波形」(合わせる作業入りの版だけ) のため。0.1 秒ごとの数字だけで、音そのものは残しません。100 本まで)
 - この拡張機能のスクリプトで起きたエラーの記録 (新しい順に最大 100 件。7 日たつと消えます)
@@ -45,7 +47,7 @@ Hakomado (以下「この拡張機能」) は、YouTube・Twitch の配信・動
 | にじさんじ公式サイト (`www.nijisanji.jp`) | にじさんじのライブスケジュール (設定 › 新着の確認 の「配信予定サイト」で「にじさんじ」を ON にしたときと、インストール直後の使い方ツアーの「見たいチャンネルを選ぶ」でそのグループを選んで「次へ」を押したときだけ。初期値は OFF)。Cookie は送りません |
 | ぶいすぽっ!のスケジュールサイト (`www.vspo-schedule.com`。有志による非公式のサイト) | ぶいすぽっ!の配信スケジュール (設定 › 新着の確認 の「配信予定サイト」で「ぶいすぽっ!」を ON にしたときと、インストール直後の使い方ツアーの「見たいチャンネルを選ぶ」でそのグループを選んで「次へ」を押したときだけ。初期値は OFF)。Cookie は送りません |
 | STPR の配信予定のデータ (`schedule-share-json.s3.ap-northeast-1.amazonaws.com`。schedule.stpr.com が使っているもの) | STPR の公式の配信予定 (設定 › 新着の確認 の「配信予定サイト」で「STPR (すとぷり)」を ON にしたときと、インストール直後の使い方ツアーの「見たいチャンネルを選ぶ」でそのグループを選んで「次へ」を押したときだけ。初期値は OFF)。Cookie は送りません |
-| Twitch (`www.twitch.tv`, `player.twitch.tv`, `gql.twitch.tv`, `static-cdn.jtvnw.net`) | 枠に Twitch の URL を入れたときだけ、Twitch の公式の埋め込みプレイヤーとチャットを表示します。チャンネル一覧に Twitch のチャンネルを登録したときは、そのチャンネルの公開ページを読み、名前・アイコン・配信中かどうか・最近の VOD を調べます (1 チャンネル 2 分に 1 回まで)。枠に入れた VOD は、枠の情報・枠の名前・視聴履歴に出すために (コラボ再生でそろえるためにも)、VOD の公開ページから題名・チャンネル名・配信の開始時刻を読みます。枠の Twitch のライブを共有・あとで見る・再生リストに入れるときだけ、その配信の VOD の番号を `gql.twitch.tv` に聞きます (送るのはチャンネルの名前だけです)。弾幕を ON にしたチャンネルのライブでは、埋め込みチャット欄に出たコメントを読んで枠の中に流します (保存も送信もしません)。チャンネルのアイコンとサムネイルを表示します。この拡張機能からの取得では Cookie を送りません (埋め込みプレイヤーとチャット欄は、Twitch のページを開くのと同じく、ブラウザでログインしている Twitch アカウントのまま表示されます) |
+| Twitch (`www.twitch.tv`, `player.twitch.tv`, `clips.twitch.tv`, `gql.twitch.tv`, `static-cdn.jtvnw.net`) | 枠に Twitch の URL を入れたときだけ、Twitch の公式の埋め込みプレイヤー (クリップはクリップ用の埋め込み) とチャットを表示します。チャンネル一覧に Twitch のチャンネルを登録したときは、そのチャンネルの公開ページを読み、名前・アイコン・配信中かどうか・最近の VOD を調べます (1 チャンネル 2 分に 1 回まで)。枠に入れた VOD は、枠の情報・枠の名前・視聴履歴に出すために (コラボ再生でそろえるためにも)、VOD の公開ページから題名・チャンネル名・配信の開始時刻を読みます。枠に入れたクリップは、同じ目的で、クリップの公開ページから題名・チャンネル名・サムネイルを読みます。枠の Twitch のライブを共有・あとで見る・再生リストに入れるときだけ、その配信の VOD の番号を `gql.twitch.tv` に聞きます (送るのはチャンネルの名前だけです)。弾幕を ON にしたチャンネルのライブでは、埋め込みチャット欄に出たコメントを読んで枠の中に流します (保存も送信もしません)。VOD の枠で弾幕か 💬 チャット欄を ON にしている間だけ、その VOD のチャットを再生位置に合わせて `gql.twitch.tv` から読み、弾幕とチャット欄に出します (送るのは VOD の番号と再生位置だけです。読んだコメントは保存も送信もしません)。チャンネルのアイコン・サムネイル・チャットのスタンプの画像を表示します。この拡張機能からの取得では Cookie を送りません (埋め込みプレイヤーとチャット欄は、Twitch のページを開くのと同じく、ブラウザでログインしている Twitch アカウントのまま表示されます) |
 | GitHub (`api.github.com`) | 新しい版が出ていないかの確認 (1 日 1 回まで。Chrome ウェブストアから入れた版では行いません)。Cookie は送りません |
 | GitHub (`raw.githubusercontent.com`) | ⚙ チャンネルの管理の「チャンネルパック」の「一覧を表示」を押したときに、チャンネルパックの一覧と選んだパック。インストール直後の使い方ツアーの「見たいチャンネルを選ぶ」で、ホロライブのほかのグループを選んで「次へ」を押したときに、そのグループのパック。一覧から追加したパック (初めから入っているホロライブを含む) の自動更新のため、Hakomado の画面を開いている間 1 日 1 回くらい、チャンネルパックの一覧と、更新されたパック。それ以外では通信しません。読むだけで、送るものはありません。Cookie は送りません |
 | 利用者が指定した URL | 利用者が URL を入れて読み込んだチャンネルパックや画像。Cookie は送りません |
@@ -59,8 +61,10 @@ Hakomado (以下「この拡張機能」) は、YouTube・Twitch の配信・動
 この拡張機能は投稿しません。投稿するかどうか・何を投稿するかは、利用者が X の画面で確かめて決めます。
 
 共有画面の「📮 サイトに投稿」を押すと、共有用のサイト Hakomado (`hakomado.contee.net`。開発者が運営) の投稿画面を新しいタブで開き、そのセットのコードを入れます。
-コードは URL の「#」の後ろに入れるので、開いただけではサイトに送られません。投稿するかどうかは、利用者がサイトの画面で確かめて決めます (投稿には X でのログインが要ります)。
-サイトでの情報の扱いは、[サイトのプライバシーポリシー](privacy-feed.md) に書いています。
+コードは URL の「#」の後ろに入れるので、開いただけではサイトに送られません。投稿するかどうかは、利用者がサイトの画面で確かめて決めます (投稿にはログインが要ります)。
+「📥 インポート」に貼った画像の QR が、このサイトのセットのページ (`https://hakomado.contee.net/s/…`。サイトのセットのページの「𝕏 で共有」で作った画像) のときは、そのページを新しいタブで開きます。
+ブラウザでそのページを開くのと同じで、サイトにはそのページへのアクセスが届きます。この拡張機能がサイトからセットを読んだり、サイトへ何かを送ったりはしません。
+サイトでの情報の扱いは、[サイトのプライバシーポリシー](https://hakomado.contee.net/privacy) に書いています。
 
 これらのサービスでの情報の扱いは、それぞれのプライバシーポリシーに従います
 ([Google](https://policies.google.com/privacy) / [GitHub](https://docs.github.com/site-policy/privacy-policies/github-general-privacy-statement) / [X](https://x.com/ja/privacy))。
@@ -98,6 +102,8 @@ When you turn captions on for a tile with "CC" (or pick a caption language with 
 
 When you pick a language to translate to, that tile's captions are translated by Chrome's on-device translation and shown under the original text. The translation is not stored and is not sent anywhere either. Chrome itself downloads the translation data and keeps it inside Chrome.
 
+When you turn on the experimental "Show the current topic" in Settings (off by default), the caption text and the stream title of tiles with captions on are given to the AI built into Chrome, which sums them up in one line shown over the tile. The AI runs on your PC; neither the text given to it nor the topic is stored or sent anywhere. Chrome itself downloads the AI data and keeps it inside Chrome.
+
 ### Information stored in your browser
 
 The following is stored only inside your browser (the extension's storage). It is never sent to the developer or to third parties.
@@ -106,7 +112,8 @@ The following is stored only inside your browser (the extension's storage). It i
 - Channels you added, picked-up channels, and channel packs you loaded
 - Watch history, Watch later and playlists (including watched positions and sync offsets)
 - The feature position of each video that you set for watch-along viewing
-- What was read from YouTube and Twitch to check stream status (recent stream and video IDs, titles and dates per channel, each stream's state and actual start/end times; a temporary cache that can be fetched again, and old entries are deleted automatically)
+- Your picks in the ⚾ draft, and a daily record of which of two channels in your list that were live at the same time you listened to longer (used only to place channels in the upper, middle or lower part of the draft results; the minutes are discarded when the day changes and only which one was longer is kept; the oldest records are deleted once the limit is reached)
+- What was read from YouTube and Twitch to check stream status (recent stream and video IDs, titles and dates per channel, each stream's state and actual start/end times, and the titles and channel names of Twitch VODs and clips in tiles; a temporary cache that can be fetched again, and old entries are deleted automatically)
 - A record of how the library's 🤝 (collab) grouping judged each pair (to check its accuracy; deleted after 8 days)
 - Each video's loudness (for the 🎚 Volume mixer's "Even out how loud tiles sound" and, only in the build with collab play adjusting, the collab strip's 〰 waveforms; only numbers every 0.1 s, never the sound itself; up to 100 videos)
 - A record of errors raised by the extension's own scripts (up to 100 entries, newest first; each is deleted after 7 days)
@@ -123,7 +130,7 @@ The extension only connects to the following. Each connection fetches what is ne
 | NIJISANJI website (`www.nijisanji.jp`) | The NIJISANJI live schedule (only while the NIJISANJI add-on is on — you turn it on under Settings › Checking for new posts › Schedule sites, or by picking that group in “Pick the channels you watch” in the first-run tour and pressing Next; off by default). No cookies are sent |
 | VSPO! schedule site (`www.vspo-schedule.com`, an unofficial fan site) | The VSPO! stream schedule (only while the VSPO! add-on is on — you turn it on under Settings › Checking for new posts › Schedule sites, or by picking that group in the first-run tour and pressing Next; off by default). No cookies are sent |
 | STPR schedule data (`schedule-share-json.s3.ap-northeast-1.amazonaws.com`, used by schedule.stpr.com) | The official STPR stream schedule (only while the STPR add-on is on — you turn it on under Settings › Checking for new posts › Schedule sites, or by picking that group in the first-run tour and pressing Next; off by default). No cookies are sent |
-| Twitch (`www.twitch.tv`, `player.twitch.tv`, `gql.twitch.tv`, `static-cdn.jtvnw.net`) | Only when you put a Twitch URL into a tile: shows Twitch's official embedded player and chat. For Twitch channels you add to the channel list: reads the channel's public page to get its name, icon, whether it is live and its recent VODs (at most once every 2 minutes per channel). For VODs in tiles: reads the VOD's public page for its title, channel name and stream start time (to show them in tile info, the tile name and watch history, and to line them up for collab play). Only when you share a Twitch live tile, save it to Watch later or add it to a playlist: asks `gql.twitch.tv` for the VOD number of that stream (only the channel name is sent). With danmaku on for a live channel: reads the comments shown in the embedded chat and scrolls them in the tile (not stored or sent anywhere). Shows channel icons and thumbnails. The extension's own requests send no cookies (the embedded player and chat appear with the Twitch account you are signed in to in the browser, the same as opening Twitch) |
+| Twitch (`www.twitch.tv`, `player.twitch.tv`, `clips.twitch.tv`, `gql.twitch.tv`, `static-cdn.jtvnw.net`) | Only when you put a Twitch URL into a tile: shows Twitch's official embedded player (the clip embed for clips) and chat. For Twitch channels you add to the channel list: reads the channel's public page to get its name, icon, whether it is live and its recent VODs (at most once every 2 minutes per channel). For VODs in tiles: reads the VOD's public page for its title, channel name and stream start time (to show them in tile info, the tile name and watch history, and to line them up for collab play). For clips in tiles: reads the clip's public page for its title, channel name and thumbnail, for the same purposes. Only when you share a Twitch live tile, save it to Watch later or add it to a playlist: asks `gql.twitch.tv` for the VOD number of that stream (only the channel name is sent). With danmaku on for a live channel: reads the comments shown in the embedded chat and scrolls them in the tile (not stored or sent anywhere). Only while danmaku or the 💬 chat panel is on for a VOD tile: reads that VOD's chat from `gql.twitch.tv` in step with the playback position and shows it as danmaku and in the chat panel (only the VOD number and the playback position are sent; the comments are not stored or sent anywhere). Shows channel icons, thumbnails and chat emotes. The extension's own requests send no cookies (the embedded player and chat appear with the Twitch account you are signed in to in the browser, the same as opening Twitch) |
 | GitHub (`api.github.com`) | Checking for a newer version (at most once a day; not done in the version installed from the Chrome Web Store). No cookies are sent |
 | GitHub (`raw.githubusercontent.com`) | When you press "Show the list" under "Channel packs" in Manage channels: the list of channel packs and the pack you choose. When you pick a group other than hololive in “Pick the channels you watch” in the first-run tour and press Next: that group’s pack. To auto-update the packs you added from the list (including the built-in hololive channels), about once a day while a Hakomado page is open: the list of channel packs and the packs that were updated. Not contacted otherwise. It only reads; nothing is sent. No cookies are sent |
 | URLs you enter | Channel packs or images you load from a URL. No cookies are sent |
@@ -137,8 +144,10 @@ To add the image, it asks for permission to access `x.com` the first time you pr
 The extension never posts; you review the post on X and decide whether and what to post.
 
 When you press "📮 Post to the site" on the share screen, the extension opens the post screen of the sharing site Hakomado (`hakomado.contee.net`, run by the developer) in a new tab with that set's code filled in.
-The code is placed after the "#" in the URL, so opening the page does not send it to the site. You review it on the site and decide whether to post (posting requires signing in with X).
-How the site handles information is described in [the site's privacy policy](privacy-feed.md).
+The code is placed after the "#" in the URL, so opening the page does not send it to the site. You review it on the site and decide whether to post (posting requires signing in).
+When the QR in an image you paste into "📥 Import" is a set page on this site (`https://hakomado.contee.net/s/…`, made with "𝕏 Share" on the site's set page), the extension opens that page in a new tab.
+This is the same as opening the page in your browser, so the site receives the visit to that page. The extension does not read the set from the site or send anything to it.
+How the site handles information is described in [the site's privacy policy](https://hakomado.contee.net/privacy).
 
 Information on those services is handled under their own privacy policies
 ([Google](https://policies.google.com/privacy) / [GitHub](https://docs.github.com/site-policy/privacy-policies/github-general-privacy-statement) / [X](https://x.com/en/privacy)).
