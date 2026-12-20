@@ -1,16 +1,30 @@
-MIT License
+Copyright (c) 2026 contee213. All rights reserved.
 
-Copyright (c) 2026 Hakomado contributors
+This license covers Hakomado: the browser extension, the Hakomado phone app,
+and the files in this repository (the "Software"), except as noted below.
 
-Permission is hereby granted, free of charge, to any person obtaining a copy
-of this software and associated documentation files (the "Software"), to deal
-in the Software without restriction, including without limitation the rights
-to use, copy, modify, merge, publish, distribute, sublicense, and/or sell
-copies of the Software, and to permit persons to whom the Software is
-furnished to do so, subject to the following conditions:
+You may install and use the Software, as distributed through the Chrome Web
+Store or the releases of this repository, for your own use.
 
-The above copyright notice and this permission notice shall be included in all
-copies or substantial portions of the Software.
+You may not, without prior written permission from the copyright holder,
+copy, modify, merge, publish, distribute, sublicense or sell the Software or
+any part of it, or distribute any work based on it.
+
+Channel packs (packs/) are made and submitted by users. You may fork this
+repository on GitHub and send a pull request to submit or update a pack. By
+submitting a pack, you allow it to be distributed through this repository and
+the Software.
+
+Channel names, icons and other content of channels that appear in the
+Software belong to their respective channels and rights holders.
+
+Third-party components included in the Software are licensed under their own
+terms (the paths are inside the release zip):
+- jsQR: Apache License 2.0 (vendor/jsQR.LICENSE.txt)
+- qrcode-generator: MIT License (at the top of vendor/qrcode-generator.js)
+- M PLUS Rounded 1c font: SIL Open Font License 1.1 (fonts/OFL.txt)
+- Go standard library, in the Hakomado phone app: BSD 3-Clause License
+  (the full text is at the end of this file)
 
 THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR
 IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY,
@@ -19,3 +33,70 @@ AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER
 LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,
 OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE
 SOFTWARE.
+
+----------------------------------------------------------------------
+
+Copyright (c) 2026 contee213. 著作権はすべて contee213 が持ちます。
+
+このライセンスは、Hakomado (ブラウザーの拡張機能・Hakomado のスマホ用の PC の
+アプリ・このリポジトリのファイル。以下「本ソフトウェア」) に適用します。
+ただし、下に書いたものは除きます。
+
+Chrome ウェブストアか、このリポジトリのリリースで配っている本ソフトウェアを、
+自分で使うために入れて使うことができます。
+
+著作権者の書面での許可なく、本ソフトウェアの全部または一部を、複製・改変・
+結合・公開・配布・再許諾・販売すること、本ソフトウェアをもとにしたものを配る
+ことはできません。
+
+チャンネルパック (packs/) は、利用者が作って投稿したものです。パックを投稿・
+更新するために、GitHub でこのリポジトリをフォークして、プルリクエストを出す
+ことができます。パックを投稿すると、そのパックをこのリポジトリと本ソフトウェア
+で配ることを許したことになります。
+
+本ソフトウェアに出てくるチャンネル名・アイコンなど、チャンネルの内容は、
+それぞれのチャンネル・権利者のものです。
+
+本ソフトウェアに入っているほかの人の部品は、それぞれのライセンスに従います
+(パスはリリースの ZIP の中のものです):
+- jsQR: Apache License 2.0 (vendor/jsQR.LICENSE.txt)
+- qrcode-generator: MIT License (vendor/qrcode-generator.js の先頭)
+- フォント M PLUS Rounded 1c: SIL Open Font License 1.1 (fonts/OFL.txt)
+- Go の標準ライブラリ (Hakomado のスマホ用の PC のアプリの中): BSD 3-Clause
+  License (全文はこのファイルの最後)
+
+本ソフトウェアは「現状のまま」提供し、明示・黙示を問わず、どんな保証もしません。
+本ソフトウェアやその使用から生じたどんな請求・損害・責任についても、作者と
+著作権者は責任を負いません。
+
+----------------------------------------------------------------------
+
+Go standard library (in the Hakomado phone app)
+
+Copyright 2009 The Go Authors.
+
+Redistribution and use in source and binary forms, with or without
+modification, are permitted provided that the following conditions are
+met:
+
+   * Redistributions of source code must retain the above copyright
+notice, this list of conditions and the following disclaimer.
+   * Redistributions in binary form must reproduce the above
+copyright notice, this list of conditions and the following disclaimer
+in the documentation and/or other materials provided with the
+distribution.
+   * Neither the name of Google LLC nor the names of its
+contributors may be used to endorse or promote products derived from
+this software without specific prior written permission.
+
+THIS SOFTWARE IS PROVIDED BY THE COPYRIGHT HOLDERS AND CONTRIBUTORS
+"AS IS" AND ANY EXPRESS OR IMPLIED WARRANTIES, INCLUDING, BUT NOT
+LIMITED TO, THE IMPLIED WARRANTIES OF MERCHANTABILITY AND FITNESS FOR
+A PARTICULAR PURPOSE ARE DISCLAIMED. IN NO EVENT SHALL THE COPYRIGHT
+OWNER OR CONTRIBUTORS BE LIABLE FOR ANY DIRECT, INDIRECT, INCIDENTAL,
+SPECIAL, EXEMPLARY, OR CONSEQUENTIAL DAMAGES (INCLUDING, BUT NOT
+LIMITED TO, PROCUREMENT OF SUBSTITUTE GOODS OR SERVICES; LOSS OF USE,
+DATA, OR PROFITS; OR BUSINESS INTERRUPTION) HOWEVER CAUSED AND ON ANY
+THEORY OF LIABILITY, WHETHER IN CONTRACT, STRICT LIABILITY, OR TORT
+(INCLUDING NEGLIGENCE OR OTHERWISE) ARISING IN ANY WAY OUT OF THE USE
+OF THIS SOFTWARE, EVEN IF ADVISED OF THE POSSIBILITY OF SUCH DAMAGE.

@@ -166,8 +166,10 @@ A pack is a JSON file like the one below. Besides submitting it to `packs/`, you
 
 ## License
 
-[MIT License](LICENSE)
+All rights reserved. You may install and use Hakomado for your own use, but you may not copy, modify or distribute its code. See [LICENSE](LICENSE).
 
-The font used for share image titles, [M PLUS Rounded 1c](https://fonts.google.com/specimen/M+PLUS+Rounded+1c) (`extension/fonts/`), is licensed under the [SIL Open Font License 1.1](https://openfontlicense.org/) (the full text is in `fonts/OFL.txt` in the release zip).
+The QR code components (jsQR: Apache License 2.0, qrcode-generator: MIT License) are licensed under their own terms.
+
+The font used for share image titles, [M PLUS Rounded 1c](https://fonts.google.com/specimen/M+PLUS+Rounded+1c), is licensed under the [SIL Open Font License 1.1](https://openfontlicense.org/) (the full text is in `fonts/OFL.txt` in the release zip).
 
 Channel names and icons (URLs to images on YouTube) in the initial data belong to each channel / rights holder.

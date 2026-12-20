@@ -166,8 +166,10 @@ Hakomado の初期データはホロライブのチャンネルだけです。�
 
 ## ライセンス
 
-[MIT License](LICENSE)
+著作権はすべて作者が持ちます (All rights reserved)。自分で使うために入れて使うのは自由ですが、コードの複製・改変・配布はできません。詳しくは [LICENSE](LICENSE) を見てください。
 
-共有画像のタイトルに使うフォント [M PLUS Rounded 1c](https://fonts.google.com/specimen/M+PLUS+Rounded+1c) (`extension/fonts/`) は [SIL Open Font License 1.1](https://openfontlicense.org/) です (ライセンスの全文は、リリースの ZIP の `fonts/OFL.txt` に入っています)。
+QR コードの読み書きの部品 (jsQR: Apache License 2.0、qrcode-generator: MIT License) は、それぞれのライセンスに従います。
+
+共有画像のタイトルに使うフォント [M PLUS Rounded 1c](https://fonts.google.com/specimen/M+PLUS+Rounded+1c) は [SIL Open Font License 1.1](https://openfontlicense.org/) です (ライセンスの全文は、リリースの ZIP の `fonts/OFL.txt` に入っています)。
 
 初期データに含まれるチャンネル名・アイコン (YouTube 上の画像への URL) は、各チャンネル / 権利者のものです。
