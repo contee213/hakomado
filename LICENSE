@@ -1,6 +1,6 @@
 Copyright (c) 2026 contee213. All rights reserved.
 
-This license covers Hakomado: the browser extension, the Hakomado phone app,
+This license covers Hakomado: the browser extension, the Hakomado Link app,
 and the files in this repository (the "Software"), except as noted below.
 
 You may install and use the Software, as distributed through the Chrome Web
@@ -23,7 +23,7 @@ terms (the paths are inside the release zip):
 - jsQR: Apache License 2.0 (vendor/jsQR.LICENSE.txt)
 - qrcode-generator: MIT License (at the top of vendor/qrcode-generator.js)
 - M PLUS Rounded 1c font: SIL Open Font License 1.1 (fonts/OFL.txt)
-- Go standard library, in the Hakomado phone app: BSD 3-Clause License
+- Go standard library, in the Hakomado Link app: BSD 3-Clause License
   (the full text is at the end of this file)
 
 THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR
@@ -38,8 +38,8 @@ SOFTWARE.
 
 Copyright (c) 2026 contee213. 著作権はすべて contee213 が持ちます。
 
-このライセンスは、Hakomado (ブラウザーの拡張機能・Hakomado のスマホ用の PC の
-アプリ・このリポジトリのファイル。以下「本ソフトウェア」) に適用します。
+このライセンスは、Hakomado (ブラウザーの拡張機能・PC のアプリ Hakomado Link・
+このリポジトリのファイル。以下「本ソフトウェア」) に適用します。
 ただし、下に書いたものは除きます。
 
 Chrome ウェブストアか、このリポジトリのリリースで配っている本ソフトウェアを、
@@ -62,7 +62,7 @@ Chrome ウェブストアか、このリポジトリのリリースで配って�
 - jsQR: Apache License 2.0 (vendor/jsQR.LICENSE.txt)
 - qrcode-generator: MIT License (vendor/qrcode-generator.js の先頭)
 - フォント M PLUS Rounded 1c: SIL Open Font License 1.1 (fonts/OFL.txt)
-- Go の標準ライブラリ (Hakomado のスマホ用の PC のアプリの中): BSD 3-Clause
+- Go の標準ライブラリ (PC のアプリ Hakomado Link の中): BSD 3-Clause
   License (全文はこのファイルの最後)
 
 本ソフトウェアは「現状のまま」提供し、明示・黙示を問わず、どんな保証もしません。
@@ -71,7 +71,7 @@ Chrome ウェブストアか、このリポジトリのリリースで配って�
 
 ----------------------------------------------------------------------
 
-Go standard library (in the Hakomado phone app)
+Go standard library (in the Hakomado Link app)
 
 Copyright 2009 The Go Authors.
 
